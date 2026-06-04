@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- HR Main Menu -->
+        <menuitem id="menu_om_hr" name="Nh\u00e2n S\u1ef1" sequence="60" web_icon="om_hr,static/description/icon.png"/>
+
+        <!-- Organization Menu -->
+        <menuitem id="menu_om_hr_organization" name="T\u1ed5 Ch\u1ee9c" parent="menu_om_hr" sequence="10"/>
+        <menuitem id="menu_om_department" name="Ph\u00f2ng Ban" parent="menu_om_hr_organization" action="action_om_department" sequence="1"/>
+        <menuitem id="menu_om_job" name="V\u1ecb Tr\u00ed C\u00f4ng Vi\u1ec7c" parent="menu_om_hr_organization" action="action_om_job" sequence="2"/>
+
+        <!-- Employees Menu -->
+        <menuitem id="menu_om_hr_employees" name="Nh\u00e2n Vi\u00ean" parent="menu_om_hr" sequence="20"/>
+        <menuitem id="menu_om_employee" name="Nh\u00e2n Vi\u00ean" parent="menu_om_hr_employees" action="action_om_employee" sequence="1"/>
+
+        <!-- Attendance &amp; Leave Menu -->
+        <menuitem id="menu_om_hr_attendance" name="Ch\u1ea5m C\u00f4ng &amp; Ngh\u1ec9 Ph\u00e9p" parent="menu_om_hr" sequence="30"/>
+        <menuitem id="menu_om_attendance" name="Ch\u1ea5m C\u00f4ng" parent="menu_om_hr_attendance" action="action_om_attendance" sequence="1"/>
+        <menuitem id="menu_om_leave_request" name="\u0110\u01a1n Ngh\u1ec9 Ph\u00e9p" parent="menu_om_hr_attendance" action="action_om_leave_request" sequence="2"/>
+    </data>
+</odoo>

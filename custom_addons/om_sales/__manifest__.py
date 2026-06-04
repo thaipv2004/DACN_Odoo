@@ -8,7 +8,6 @@
      'website',
      'sale',
      'stock',
-     # 'account',
 
    ],
    "data":[

@@ -1,0 +1,35 @@
+/* HR Module CSS */
+.om_hr_card {
+    border-radius: 8px;
+    padding: 16px;
+    background: #f8f9fa;
+    margin-bottom: 12px;
+}
+
+.om_hr_card h4 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+.om_hr_status_badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.om_hr_status_present {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.om_hr_status_absent {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.om_hr_status_late {
+    background-color: #fff3cd;
+    color: #856404;
+}

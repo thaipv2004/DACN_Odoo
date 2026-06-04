@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="dept_executive" model="om.department">
+            <field name="name">Ban Điều Hành</field>
+            <field name="active">True</field>
+        </record>
+
+        <record id="dept_management" model="om.department">
+            <field name="name">Quản Lý</field>
+            <field name="active">True</field>
+        </record>
+
+        <record id="dept_sales" model="om.department">
+            <field name="name">Bán Hàng</field>
+            <field name="active">True</field>
+        </record>
+
+        <record id="dept_hr" model="om.department">
+            <field name="name">Nhân Sự</field>
+            <field name="active">True</field>
+        </record>
+
+        <record id="dept_it" model="om.department">
+            <field name="name">Công Nghệ Thông Tin</field>
+            <field name="active">True</field>
+        </record>
+
+        <record id="dept_operations" model="om.department">
+            <field name="name">Vận Hành</field>
+            <field name="active">True</field>
+        </record>
+
+        <record id="dept_finance" model="om.department">
+            <field name="name">Tài Chính</field>
+            <field name="active">True</field>
+        </record>
+    </data>
+</odoo>
