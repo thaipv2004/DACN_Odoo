@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Job Position List View -->
+        <record id="view_om_job_list" model="ir.ui.view">
+            <field name="name">om.job.list</field>
+            <field name="model">om.job</field>
+            <field name="type">tree</field>
+            <field name="arch" type="xml">
+                <tree string="Vị Trí Công Việc">
+                    <field name="name"/>
+                    <field name="department_id"/>
+                    <field name="salary_from"/>
+                    <field name="salary_to"/>
+                    <field name="employee_count"/>
+                    <field name="active"/>
+                </tree>
+            </field>
+        </record>
+
+        <!-- Job Position Form View -->
+        <record id="view_om_job_form" model="ir.ui.view">
+            <field name="name">om.job.form</field>
+            <field name="model">om.job</field>
+            <field name="arch" type="xml">
+                <form string="Vị Trí Công Việc">
+                    <sheet>
+                        <div class="oe_title">
+                            <h1>
+                                <field name="name" placeholder="Chức Danh"/>
+                            </h1>
+                        </div>
+                        <group>
+                            <group>
+                                <field name="department_id"/>
+                                <field name="active"/>
+                            </group>
+                            <group>
+                                <field name="salary_from" widget="monetary"/>
+                                <field name="salary_to" widget="monetary"/>
+                            </group>
+                        </group>
+                        <group string="Chi Tiết Công Việc">
+                            <field name="description" nolabel="1"/>
+                        </group>
+                        <group string="Yêu Cầu">
+                            <field name="requirements" nolabel="1"/>
+                        </group>
+                        <notebook>
+                            <page string="Nhân Viên">
+                                <field name="employee_ids" readonly="1">
+                                    <tree>
+                                        <field name="name"/>
+                                        <field name="status"/>
+                                        <field name="join_date"/>
+                                    </tree>
+                                </field>
+                            </page>
+                        </notebook>
+                    </sheet>
+                    <div class="oe_chatter">
+                        <field name="message_follower_ids" groups="base.group_user"/>
+                        <field name="activity_ids"/>
+                        <field name="message_ids"/>
+                    </div>
+                </form>
+            </field>
+        </record>
+
+        <!-- Job Position Action -->
+        <record id="action_om_job" model="ir.actions.act_window">
+            <field name="name">Vị Trí Công Việc</field>
+            <field name="res_model">om.job</field>
+            <field name="view_mode">list,form</field>
+            <field name="help" type="html">
+                <p class="o_view_nocontent_smiling_face">
+                    Tạo mới vị trí công việc
+                </p>
+            </field>
+        </record>
+    </data>
+</odoo>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="job_director" model="om.job">
+            <field name="name">Giám Đốc</field>
+            <field name="department_id" ref="om_hr.dept_executive"/>
+            <field name="description">Giám Đốc Công Ty</field>
+            <field name="salary_from">10000000</field>
+            <field name="salary_to">20000000</field>
+        </record>
+
+        <record id="job_manager" model="om.job">
+            <field name="name">Trưởng Phòng</field>
+            <field name="department_id" ref="om_hr.dept_management"/>
+            <field name="description">Trưởng Phòng Ban</field>
+            <field name="salary_from">5000000</field>
+            <field name="salary_to">10000000</field>
+        </record>
+
+        <record id="job_staff" model="om.job">
+            <field name="name">Nhân Viên</field>
+            <field name="department_id" ref="om_hr.dept_operations"/>
+            <field name="description">Nhân Viên Tổng Hợp</field>
+            <field name="salary_from">3000000</field>
+            <field name="salary_to">5000000</field>
+        </record>
+
+        <record id="job_intern" model="om.job">
+            <field name="name">Thực Tập Sinh</field>
+            <field name="department_id" ref="om_hr.dept_operations"/>
+            <field name="description">Vị Trí Thực Tập</field>
+            <field name="salary_from">0</field>
+            <field name="salary_to">1000000</field>
+        </record>
+    </data>
+</odoo>
